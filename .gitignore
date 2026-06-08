@@ -1,0 +1,29 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+#env and config
+config.py
+.env
+
+# db
+*.db
+*.sqlite
+*.sqlite3
+data/
+services/database.py
+services/cache.py
+
+#venv stuff
+venv/
+env/
+.venv/
+
+# JSON dump files
+response_*.json
+
+#vscode and stuff
+.idea/
+.vscode/
+*.swp
